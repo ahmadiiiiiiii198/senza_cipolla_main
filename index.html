@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Pizzeria Senza Cipolla - Premium Pizza and Kebab in Turin. Open late every day." />
+  <title>Pizzeria Senza Cipolla | Premium Kebab & Pizza</title>
+  <link rel="icon" type="image/x-icon" href="/untitled3.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+  <div id="app">
+    <!-- Navigation -->
+    <nav id="navbar">
+      <div class="container nav-container">
+        <a href="#" class="logo">
+          <img src="/untitled3.png" alt="Senza Cipolla Logo">
+          Senza<span class="accent">Cipolla</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+      <a href="#home">Home</a>
+      <a href="#about">Our Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1 class="animate-up">A Symphony of <span class="text-gradient">Flavors</span></h1>
+        <p class="animate-up delay-1">Experience the finest authentic Kebabs and artisanal Pizzas in the heart of Turin. Prepared with passion, served with elegance.</p>
+        <div class="hero-buttons animate-up delay-2">
+          <a href="#menu" class="btn primary">Explore Menu</a>
+          <a href="#contact" class="btn secondary">Find Us</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Info Banner -->
+    <div class="info-banner">
+      <div class="container">
+        <div class="info-item">
+          <span class="icon">🕒</span>
+          <span>Daily: 11:00 AM – 3:00 AM</span>
+        </div>
+        <div class="info-item">
+          <span class="icon">📍</span>
+          <span>C.so Giulio Cesare 36, Turin</span>
+        </div>
+        <div class="info-item">
+          <span class="icon">⭐</span>
+          <span>Rated 4.8/5 on Google</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container grid-2">
+        <div class="about-text animate-on-scroll">
+          <h2 class="section-title">Culinary Excellence</h2>
+          <p>Welcome to <strong>Pizzeria Senza Cipolla</strong>. Despite our name, our flavors are bold and unforgettable. We specialize in crafting the perfect balance between traditional Italian pizza and premium Middle Eastern kebab.</p>
+          <p>Using only the finest ingredients, our meats are marinated to perfection and grilled over open flames, while our pizzas feature a delicate, perfectly charred crust.</p>
+          <ul class="features-list">
+            <li>Signature Mixed Grills</li>
+            <li>Authentic Italian Crust</li>
+            <li>Premium Spices & Marinades</li>
+            <li>Late Night Dining</li>
+          </ul>
+        </div>
+        <div class="about-image animate-on-scroll">
+          <div class="img-wrapper">
+            <img src="https://images.pexels.com/photos/1083161/pexels-photo-1083161.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Restaurant Interior" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Preview -->
+    <section id="menu" class="section bg-dark">
+      <div class="container">
+        <h2 class="section-title text-center" style="display: block;">Our Signature Menu</h2>
+        <p class="text-center" style="color: var(--text-muted); margin-bottom: 3rem; font-size: 1.1rem;">Indulge in our carefully curated selection of masterfully prepared dishes.</p>
+
+        <!-- Categories -->
+        <div class="menu-categories">
+          <button class="btn secondary category-btn active" data-category="all">All</button>
+          <button class="btn secondary category-btn" data-category="grill">Royal Grill</button>
+          <button class="btn secondary category-btn" data-category="pizza">Pizza</button>
+          <button class="btn secondary category-btn" data-category="sides">Sides & Drinks</button>
+        </div>
+
+        <div id="menu-container" class="menu-grid">
+          <!-- Items injected via JS -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contact/Location -->
+    <section id="contact" class="section bg-black">
+      <div class="container grid-2">
+        <div class="contact-info animate-on-scroll">
+          <h2 class="section-title">Visit Us</h2>
+          <div class="contact-item">
+            <h3>Location</h3>
+            <p>C.so Giulio Cesare, 36<br>10152 Torino TO, Italy</p>
+          </div>
+          <div class="contact-item">
+            <h3>Opening Hours</h3>
+            <p>Monday - Sunday: 11:00 AM – 03:00 AM</p>
+          </div>
+          <div class="contact-item">
+            <h3>Reservations & Orders</h3>
+            <p><a href="tel:3479190907" class="contact-link">📞 +39 347 919 0907</a></p>
+          </div>
+          <div class="mt-2">
+            <a href="https://www.google.com/maps/dir//C.so+Giulio+Cesare,+36,+10152+Torino+TO" target="_blank"
+              class="btn primary">Get Directions</a>
+          </div>
+        </div>
+        <div class="map-wrapper animate-on-scroll">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2817.653457198642!2d7.6830!3d45.078!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47886d6428282828%3A0x2828282828282828!2sC.so%20Giulio%20Cesare%2C%2036%2C%2010152%20Torino%20TO!5e0!3m2!1sen!2sit!4v1600000000000!5m2!1sen!2sit"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container footer-content">
+        <p>&copy; 2026 Pizzeria Senza Cipolla. Crafted with precision.</p>
+        <div class="socials">
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating Cart Button -->
+    <div id="cart-btn" class="cart-floating-btn">
+      🛒
+      <span id="cart-count" class="cart-badge">0</span>
+    </div>
+
+    <!-- Order Modal -->
+    <div id="order-modal" class="modal-overlay">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 id="modal-title">Your Cart</h2>
+          <button class="close-modal">&times;</button>
+        </div>
+        <div class="modal-body" id="modal-body">
+          <!-- Dynamic Content -->
+        </div>
+        <div class="modal-footer" id="modal-footer">
+          <!-- Dynamic Footer Actions -->
+        </div>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>
